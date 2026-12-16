@@ -1,0 +1,79 @@
+# Star stacking
+
+The **Star stacking (landscape / trails)** tab (Night mode) combines many exposures from a tripod into one image: a low-noise sky with sharp stars over a sharp foreground, or star trails. It does what Sequator does, without the black box: every frame is measured and scored, a chart shows the measures, and a log lists each step and what it did.
+
+## Shooting
+
+- **10–20 or more light frames** (sky shots) with the same focal length, aperture, ISO and exposure. RAW is best.
+- **10–20 dark frames** right after, without moving anything: lens cap on, same ISO and exposure time. They remove thermal noise and hot pixels; even a few help a lot at high ISO.
+- Optional: **flat frames** (an evenly lit white surface, same focal length and aperture) against vignetting and dust; **bias frames** (shortest exposure, cap on); **flat-dark frames**.
+- Optional: one **foreground image** from the same tripod position, at blue hour or as a long, low-ISO exposure. It replaces the noisy stacked ground.
+
+## A Milky Way over a sharp landscape
+
+1. **Preset → Milky Way landscape** (freeze ground, sky detected automatically, distortion correction, light pollution).
+2. Highlight **Light frames** → **Add…** (or type a folder into the path box). Add the calibration frames to their groups the same way. Click any entry in the lists to see its options and an explanation.
+3. Highlight **Sky region**:
+   - **Boundary line**: drag a line along the horizon in the base image view;
+   - **Gradient**: the line plus a soft transition;
+   - **Irregular mask**: paint the sky (left button) and erase (right button);
+   - **◎ Detect sky** paints a first mask. It is a quick start, not the last word: trees and buildings counted as sky get blurred by the alignment.
+4. **◐ Quick preview** (Ctrl+P): a fast result from up to 10 frames, nothing saved.
+5. Open the **Frame report**: the chart shows at once which frames are worse (clouds, dew, wind, a bumped tripod). Click a frame to exclude or include it.
+6. Check the **Save as** row (name, type, folder) and the space estimate under it, then **▶ Start** (Ctrl+Enter).
+7. Adjust the post-processing on the right; it applies at once. **⬇ Save result…** saves again with the new settings.
+
+### Composition
+
+| Composition | Use |
+|---|---|
+| **Align stars → Freeze ground** | Aligns only the sky, so sky and foreground both stay sharp. Needs a sky region and at least 4 frames. The usual choice for landscapes. |
+| **Align stars → Select best pixels** | Aligns on the stars and drops outliers (planes, satellites). When the foreground doesn't matter. |
+| **Align stars → Accumulation** | Plain average of the aligned frames. |
+| **Align stars → Align only** | Just writes the aligned frames, for another program. |
+| **Star trails** | No alignment; see below. |
+
+### Useful settings (under Advanced ▸)
+
+- **Frame rejection** leaves out frames clearly worse than the typical one.
+- **Reduce distor. effects** corrects the lens distortion that leaves short trails in the corners of long sequences (**Auto**, **Lens**, **Complex**).
+- **Reduce dynamic noises** removes hot pixels when you have no darks.
+- **RAW conversion → half size**: 4× fewer pixels, much faster, for trying things out.
+- **Merge 4 pixels**: adds up 2×2 pixels, brighter and less noisy at half the size.
+
+### Post-processing in the tab
+
+On the right: **Background extraction** (gradients from light pollution, moonlight, vignetting), **Color calibration** (auto: neutral background, white stars), **Reduce colour noise**, **Light pollution**, **Enhance star light**, **Auto brightness**, **High dynamic range** and the **Tone** curve (sRGB, MTF, Arcsinh, GHS). For more, **✎ Use in Post-processing**.
+
+**Linear (for processing)** saves the light as measured, for Siril, PixInsight or the Post-processing tab (use FITS, XISF or TIFF). **Stretched (for viewing)** saves the image as shown.
+
+## Star trails
+
+1. **Preset → Star trails**, add the frames, set a sky region if there is a foreground.
+2. **Fill gaps between frames** fills the short breaks of the camera's interval along the measured star motion: continuous lines instead of dashes.
+3. **Trail fade**: **Fade in** (Sequator's motion effect), **Fade out** or **Both ends** (comet-like).
+4. **▶ Start**.
+
+## Stacked panorama panels
+
+A low-noise Milky Way panorama: shoot several frames at each panorama position, with overlap between the positions.
+
+1. Stack the frames of the first position (**▶ Start**), then **⇄ Use in the Stitcher (panorama panel)**.
+2. Replace the light frames with the next position's, give the output a new name, **▶ Start**, **⇄ Use in the Stitcher** again, and so on.
+3. In the Panorama stitcher tab, **▶ Run all steps** joins the panels.
+
+Save every panel as `.tif` with the same post-processing, so their brightness and colours match.
+
+## Projects and the command line
+
+**Save project…** writes a `.stackproj` with the file lists, the sky region and every setting.
+
+`panostack` (next to the program) runs the same stacking from a terminal; `panostack --help` lists the options:
+
+```
+panostack --mode freeze --horizon 0.62 --darks darks/ -o night.tif lights/
+panostack --mode trails --fade in --fill-gaps --auto-sky -o trails.jpg lights/
+panostack --preview lights/            # quick check, nothing saved
+```
+
+All controls: [manual, chapter 8](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_en.md#8-star-stacking).

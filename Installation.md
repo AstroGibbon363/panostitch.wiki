@@ -1,23 +1,68 @@
 # Installation
 
-1. Download the zip for your system from [Releases](https://github.com/AstroGibbon363/panostitch/releases) (the one marked *Latest*).
-2. Unzip it anywhere.
-3. Run **panostitch** (`panostitch.exe` on Windows).
+There is nothing to install: PanoStitch is one program file plus its manuals.
 
-Nothing else is needed. Optional extras:
+1. Download the zip for your system from the [website](https://astrogibbon.github.io) (the button picks your system) or from [Releases](https://github.com/AstroGibbon363/panostitch/releases/latest):
+   - `panostitch-…-windows-x86_64.zip` for Windows 10 and 11 (64-bit)
+   - `panostitch-…-macos.zip` for macOS, Apple Silicon and Intel
+   - `panostitch-…-linux-x86_64.zip` for Linux (64-bit)
+2. Unzip it anywhere: your desktop, a USB stick, a programs folder.
+3. Start the program, as below.
 
-| Extra | What for |
+The downloads are **not signed yet**, so Windows and macOS warn you the first time.
+
+## Windows
+
+Double-click `panostitch.exe`.
+
+- **"Windows protected your PC"** (SmartScreen): click **More info**, then **Run anyway**. This is asked only once.
+- **Smart App Control** (Windows 11) blocks unsigned programs and has no "run anyway" button. If it is switched on (*Windows Security → App & browser control → Smart App Control*), PanoStitch cannot start until signed downloads are available; they are being worked on.
+
+## macOS
+
+Open `PanoStitch.app` (drag it to *Applications* if you like). It runs on Apple Silicon and Intel Macs.
+
+The first time, macOS refuses to open it because it is not signed by Apple:
+
+- open **System Settings → Privacy & Security** and click **Open Anyway**;
+- on macOS 14 and older: right-click the app and choose **Open**;
+- or, once, in Terminal: `xattr -dr com.apple.quarantine` followed by the unzipped folder.
+
+## Linux
+
+Run `panostitch` (if your file manager unzipped it without the execute permission: `chmod +x panostitch`). It needs a graphics driver with OpenGL and X11 or Wayland, as every desktop has.
+
+## Optional extras
+
+| Extra | What for | How |
+|---|---|---|
+| **ffmpeg** | MP4 and WebM videos in the Timelapse tab (animated GIF and numbered images work without it) | Windows: `winget install ffmpeg`; macOS: Homebrew (`brew install ffmpeg`); Linux: your package manager. Or put `ffmpeg` next to the program. The tab says where it found it. |
+| **zenity**, **kdialog** or **yad** (Linux) | File dialogs. Most desktops have one; without them, type paths into the path box. | your package manager |
+| **LibRaw** (`dcraw_emu`), **RawTherapee**, **darktable**, **dcraw** | Other RAW decoders, e.g. to use your RawTherapee edits (`.pp3`). The built-in decoder works for most cameras. | your package manager or their websites |
+
+## Updating
+
+Download the new zip and use it instead of the old one. Your settings, presets and recent projects are kept in the settings folder, not next to the program, so they carry over.
+
+## Uninstalling
+
+Delete the unzipped folder. To remove the settings too, delete the settings folder:
+
+| System | Settings folder |
 |---|---|
-| **ffmpeg** | MP4 / WebM videos in the Timelapse tab (GIF and numbered images work without it) |
-| **zenity** or **kdialog** (Linux) | File dialogs. Usually installed with the desktop; without them, type paths into the path box |
-| LibRaw, RawTherapee, darktable or dcraw | Other RAW decoders (the built-in one works for most cameras) |
+| Windows | `%APPDATA%\panostitch` |
+| macOS | `~/Library/Application Support/panostitch` |
+| Linux | `~/.config/panostitch` |
 
-**Windows** may warn about an unknown publisher the first time: *More info → Run anyway*.
+## Building from source
 
-**macOS**: no download yet; build from source:
+Needs Rust (<https://rustup.rs>); on Linux also the usual X11/Wayland and OpenGL development libraries.
 
 ```
-cargo build --release      # needs Rust from https://rustup.rs
+git clone https://github.com/AstroGibbon363/panostitch
+cd panostitch
+git checkout v0.4.7
+cargo build --release     # target/release/panostitch and panostack
 ```
 
-Settings are kept between sessions; projects can be saved from each tab.
+Next: [[Quick start]].
