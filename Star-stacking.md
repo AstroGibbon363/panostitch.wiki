@@ -45,7 +45,7 @@ The **Star stacking (landscape / trails)** tab (Night mode) combines many exposu
 
 On the right: **Background extraction** (gradients from light pollution, moonlight, vignetting), **Color calibration** (auto: neutral background, white stars), **Reduce colour noise**, **Light pollution**, **Enhance star light**, **Auto brightness**, **High dynamic range** and the **Tone** curve (sRGB, MTF, Arcsinh, GHS). For more, **✎ Use in Post-processing**.
 
-**Linear (for processing)** saves the light as measured, for Siril, PixInsight or the Post-processing tab (use FITS, XISF or TIFF). **Stretched (for viewing)** saves the image as shown.
+**Linear (for processing)** saves the light as measured, for Siril, PixInsight or the Post-processing tab (use FITS, XISF or TIFF). **Stretched (for viewing)** saves the stretched image. With linear saving, High dynamic range, Tone and Color space are greyed (they shape only a stretched file), and **View: As saved** shows the linear result brightened for the screen; a line under the result says what the file will hold.
 
 ## Star trails
 

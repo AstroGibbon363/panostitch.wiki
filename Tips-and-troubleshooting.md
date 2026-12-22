@@ -32,7 +32,7 @@
 
 **Ghosts (doubled objects).** Keep **refine** on and **Blend → smart**. What remains comes from things that changed between shots or from parallax (the camera not turned around the lens).
 
-**Visible brightness steps.** **Even out**, then fine-tune with **Brightness (sel.)**.
+**Visible brightness steps, or a patchy sky.** **Even out** runs by itself after matching and evens out brightness and colour (phones change both from shot to shot); click it again after changing photos, then fine-tune with **Brightness (sel.)**. In a clear night sky, **◌ Vignetting** works better.
 
 **The horizon is curved or tilted.** **Pitch** for a smile or a frown, **Roll** for a tilt.
 
@@ -43,6 +43,8 @@
 **Auto crop keeps only a thin strip.** The panorama is bent: straighten it with Pitch and Roll first.
 
 **The panorama is almost black.** **Auto exposure**, or **Exposure (EV)** +1.5 to +4. FITS and other linear data: **Auto stretch**.
+
+**The saved file looks almost black, but it looked fine in the program.** It was saved **linear** (FITS and XISF are, unless you choose otherwise). That is right for Siril, PixInsight or the Post-processing tab, which stretch it. To get a picture to view or share, choose **Stretched (for viewing)** and save again. The line under the picture says beforehand what the file will hold.
 
 ## Star stacking
 
