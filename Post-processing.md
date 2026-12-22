@@ -40,7 +40,7 @@ The preview works on a copy of at most 2000 px, so it follows the sliders almost
 
 On the right: **Size** (full, or a longest side such as 2048 px for forums), file name and type, JPEG quality. The line below says how much memory saving needs.
 
-- **Linear (for processing)** saves only the linear steps (turn, crop, background extraction, colour calibration, white balance), for further processing elsewhere. **Stretched (for viewing)** saves everything as shown.
+- **Linear (for processing)** saves only the linear steps (turn, crop, background extraction, colour calibration, white balance), for further processing elsewhere. **Stretched (for viewing)** saves everything as shown. An orange line says when the file will hold only the linear steps, because the preview always shows the finished look.
 - **Keep settings for the next image** gives several images the same look, e.g. the panels of a panorama.
 
 ## Presets

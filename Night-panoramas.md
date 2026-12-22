@@ -37,7 +37,7 @@ A Milky Way panorama over a landscape, from shooting to the saved file.
 
 - **Output size**: 100 % keeps all the detail; ½ or ¼ is quicker and enough for sharing. Under it, an estimate says how much memory saving needs; it turns orange (⚠) if it doesn't fit.
 - **Format**: 16-bit **TIFF** for further editing, **JPEG** to share, **FITS** / **XISF** for astronomy software.
-- **Linear (for processing)** saves without the stretch, for Siril, PixInsight or the Post-processing tab; **Stretched (for viewing)** saves what you see.
+- **Linear (for processing)** saves without the stretch, for Siril, PixInsight or the Post-processing tab; **Stretched (for viewing)** saves the stretched picture. With linear saving, **5 · Stretch** is greyed and **View: As saved** shows the linear data brightened; see [What you see and what you save](Files-and-formats#what-you-see-and-what-you-save).
 - **⬇ Save & post-process…** (above the view) saves and opens the result in [[Post-processing]].
 - **Save project…** writes a `.panoproj` with all settings and the matches, so nothing has to be matched again.
 

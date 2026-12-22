@@ -37,6 +37,16 @@ Star stacking needs linear data, so it uses only built-in, libraw or dcraw. Noth
 
 Until you choose, FITS and XISF are saved linear and TIFF, PNG and JPEG stretched.
 
+### What you see and what you save
+
+So that the screen never misleads you:
+
+- **View: As saved** (above the picture, the default in Panorama and Star stacking) shows what the file will hold. A linear file is shown brightened for the screen only; the file stays linear.
+- A line under the picture says what the file will hold: the stretched picture or the linear data.
+- The other **View** entries are Siril's display modes (Logarithm, Asinh, AutoStretch …). They change only the screen, and an orange **view only** note stays next to them. Stretch changes don't show in them: go back to **As saved** to judge the stretch.
+- When the file will hold linear data, the settings that would not be in it are greyed: **5 · Stretch** in Panorama, **High dynamic range**, **Tone** and **Color space** in Star stacking. Post-processing shows an orange line instead, because its preview shows the finished look.
+- To save the picture as you see it, choose **Stretched (for viewing)**.
+
 **Colour profile and camera data.** TIFF, PNG and JPEG carry a colour profile (ICC), so editors and viewers show the right colours, and the camera data (EXIF) of the reference photo: camera, lens, exposure, ISO, date. Untick **Camera data (EXIF)** to leave it out. The **GPS position** goes along only when its own box is ticked, so a shared picture does not give the place away.
 
 ## Projects
