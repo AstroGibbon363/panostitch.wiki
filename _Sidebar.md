@@ -1,4 +1,4 @@
-**[PanoStitch](https://astrogibbon.github.io)** · v0.4.7
+**[PanoStitch](https://astrogibbon.github.io)** · v0.5 beta
 
 - [[Home]]
 - [[Installation]]
@@ -17,7 +17,8 @@
 - [[FAQ]]
 
 **Links**
-- [Download](https://github.com/AstroGibbon363/panostitch/releases/latest)
-- [Manual](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_en.md)
-- [Changelog](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/CHANGELOG.md)
+- [Download (stable v0.4.7)](https://github.com/AstroGibbon363/panostitch/releases/latest)
+- [Beta and nightly builds](https://github.com/AstroGibbon363/panostitch/releases)
+- [Manual](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_en.md)
+- [Changelog](https://github.com/AstroGibbon363/panostitch/blob/v0.5/CHANGELOG.md)
 - [Issues](https://github.com/AstroGibbon363/panostitch/issues)

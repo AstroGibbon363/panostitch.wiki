@@ -55,11 +55,11 @@ Each tab saves its work as a project file:
 
 | File | Tab | Keeps |
 |---|---|---|
-| `.panoproj` | Panorama stitcher | the images, every setting, the matches (no re-matching), manual moves, the crop |
+| `.ppr` | Panorama stitcher | the images, every setting, the matches (no re-matching), manual moves, the crop, control points, source masks, pre-edits and trails. Older `.panoproj` projects still open, and keep their name when saved. |
 | `.stackproj` | Star stacking | the file lists, the sky region, every setting |
 | `.tlproj` | Timelapse | the frames, the looks, the mask, every video setting |
 
-Projects store where the photos are, not the photos themselves. Move the project file together with the photos (e.g. the whole folder) and they are still found. Open a project with **Open project…**, from **Recent projects**, by dropping it on the window, or with `panostitch my.panoproj`. Projects are readable text (TOML).
+Projects store where the photos are, not the photos themselves. Move the project file together with the photos (e.g. the whole folder) and they are still found. Open a project with **Open project…**, from **Recent projects**, by dropping it on the window, or with `panostitch my.ppr`. `panocli run my.ppr` makes a project's result without the window. Projects are readable text (TOML).
 
 ## The settings folder
 
@@ -71,4 +71,4 @@ Projects store where the photos are, not the photos themselves. Move the project
 
 It holds `ui.toml` (language, Day / Night, appearance), `remembered/` (settings kept between sessions), `presets/` (Post-processing looks), `recent_projects.txt`, `last_folder.txt` and, after a crash, `crash.log`. Delete it to start afresh.
 
-More: manual chapters [11 RAW](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_en.md#11-raw-files), [12 FITS](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_en.md#12-fits-files-astronomy) and [13 Saving](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_en.md#13-saving).
+More: manual chapters [11 RAW](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_en.md#11-raw-files), [12 FITS](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_en.md#12-fits-files-astronomy) and [13 Saving](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_en.md#13-saving).

@@ -2,7 +2,7 @@
 
 There is nothing to install: PanoStitch is one program file plus its manuals.
 
-1. Download the zip for your system from the [website](https://astrogibbon.github.io) (the button picks your system) or from [Releases](https://github.com/AstroGibbon363/panostitch/releases/latest):
+1. Download the zip for your system from the [website](https://astrogibbon.github.io) (the button picks your system) or from [Releases](https://github.com/AstroGibbon363/panostitch/releases/latest). The **v0.5 beta** this wiki describes is on the [list of all releases](https://github.com/AstroGibbon363/panostitch/releases), marked *Pre-release*:
    - `panostitch-…-windows-x86_64.zip` for Windows 10 and 11 (64-bit)
    - `panostitch-…-macos.zip` for macOS, Apple Silicon and Intel
    - `panostitch-…-linux-x86_64.zip` for Linux (64-bit)
@@ -61,8 +61,8 @@ Needs Rust (<https://rustup.rs>); on Linux also the usual X11/Wayland and OpenGL
 ```
 git clone https://github.com/AstroGibbon363/panostitch
 cd panostitch
-git checkout v0.4.7
-cargo build --release     # target/release/panostitch and panostack
+git checkout v0.5        # the beta; v0.4.7 for the stable release
+cargo build --release     # target/release/panostitch, panocli and panostack
 ```
 
 Next: [[Quick start]].

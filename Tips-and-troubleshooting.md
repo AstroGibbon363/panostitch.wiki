@@ -20,9 +20,10 @@
 - Check that they really overlap another image (30–50 %).
 - Photos taken by hand or with a phone: **Preset → handheld / phone / indoors**, then **Match** again.
 - Loosen the matching (**Advanced ▸**): **Ratio test** 0.85–0.9, **Max distance** 0.4, lower **Min. inliers**, higher **Denoise**; then **Match**.
-- Still failing: switch on **show unlinked images** and place them by hand with **Ctrl+drag**.
+- Link a pair by hand: **✚ Control points…** (Matching panel), click the same point in both photos (**snap to stars** for the sky); two points are enough.
+- Still failing: switch on **show unlinked images** (**Advanced**) and place them by hand with **Ctrl+drag**.
 
-**A hole at the zenith, or sky-only frames UNLINKED.** Use the RAW files (their focal length and capture time are needed), keep **Pairs → all pairs** and **Match** again. Each sky frame needs a few dozen stars and a good overlap.
+**A hole at the zenith, or sky-only frames UNLINKED.** Use the RAW files (their focal length and capture time are needed), keep **Pairs → all pairs** and **plate solve photos of the sky** on, and **Match** again. Each sky frame needs a few dozen stars and a good overlap; the photos found on the star catalogue are marked ★ in the list.
 
 **Ground rows or the nadir UNLINKED.** Close ground shifts with the smallest camera movement (parallax), and grass at night is mostly noise. Shoot those rows from a panoramic head that turns around the lens, or patch the nadir later.
 
@@ -34,9 +35,15 @@
 
 **Visible brightness steps, or a patchy sky.** **Even out** runs by itself after matching and evens out brightness and colour (phones change both from shot to shot); click it again after changing photos, then fine-tune with **Brightness (sel.)**. In a clear night sky, **◌ Vignetting** works better.
 
-**The horizon is curved or tilted.** **Pitch** for a smile or a frown, **Roll** for a tilt.
+**The horizon is curved or tilted.** **⟷ Auto horizon**, or **✎ Horizon by hand** (click two or more points along it, then **✔ Level horizon**). By hand: **Pitch** for a smile or a frown, **Roll** for a tilt.
 
-**The top or bottom is strongly stretched.** Use the **spherical** projection.
+**Bands in the sky where the photos meet.** **◌ Vignetting** takes out the darker corners; **Gradients per photo** a gradient that differs between the photos (a town, the moon, the dawn on one side).
+
+**A satellite or plane trail is left, or only partly found.** **Find trails** misses very faint trails and parts of dashed trails (planes with blinking lights). Draw them with **✎ Draw a trail** (Satellite and aircraft trails, under the image list); for a very bright trail, raise **Width (px)**. A trail found by mistake (two stars in a row, a gap in a tree): untick it.
+
+**Something moved and the blend took the wrong photo** (a person, a branch, a car). **✐ Source masks** above the view: Shift+click picks a photo, then paint where it must be used.
+
+**The top or bottom is strongly stretched.** Use the **spherical** projection; for an all-sky panorama, **stereographic** or **fisheye**. An orange line under **Output size** says when parts are enlarged over the camera's pixels.
 
 **The panorama is squeezed or stretched sideways.** Adjust **Focal (× auto)** between 0.8 and 1.2.
 
@@ -53,6 +60,10 @@
 **Trees or buildings are blurred.** They were counted as sky. Correct the **Sky region**; **◎ Detect sky** is only a first guess.
 
 **Short trails in the corners.** Turn on **Reduce distor. effects** (Auto).
+
+**Little red, green or blue streaks or dots all over the stack.** Hot pixels, smeared by aligning on the stars. Best: dark frames. Without them, leave **Take out hot pixels** (under the light frames) on.
+
+**A gradient that won't go away.** Light pollution that changed during the night: **Remove each frame's gradient** (light frames) before stacking. On an all-sky stack, the **RBF** background model follows uneven light pollution; a lower **Strength** keeps more of a large nebula.
 
 **Freeze ground refuses to start.** It needs a sky region (not *All sky*) and at least 4 light frames.
 
@@ -81,4 +92,4 @@ Open an [issue](https://github.com/AstroGibbon363/panostitch/issues) with:
 - `crash.log` from the settings folder, if the program closed;
 - if you can, a few of the photos that went wrong.
 
-The manual's full table: [chapter 14](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_en.md#14-troubleshooting).
+The manual's full table: [chapter 14](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_en.md#14-troubleshooting).

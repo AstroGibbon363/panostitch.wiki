@@ -15,9 +15,7 @@ It reads JPEG, TIFF, PNG, camera RAW, FITS and XISF. Every step runs only when y
 
 ## This wiki
 
-This wiki describes **v0.4.7**, the current release.
-
-**Testing the next version?** [[v0.5 beta]]: what's new in v0.5.0-beta1, how to get it, and how to report what goes wrong.
+This wiki describes **v0.5**, now being tested as **v0.5.0-beta1**. The stable release is still v0.4.7, which lacks the v0.5 features: [[v0.5 beta]] lists what's new, how to get the beta and how to report what goes wrong.
 
 **Getting going**
 - [[Installation]]: download, the first start on Windows, macOS and Linux, optional extras
@@ -35,12 +33,12 @@ This wiki describes **v0.4.7**, the current release.
 - [[FAQ]]
 
 The full manual is inside the program (**? Help** or **F1**), and online in
-[English](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_en.md),
-[Česky](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_cs.md),
-[Deutsch](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_de.md),
-[Español](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_es.md),
-[Français](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_fr.md) and
-[Polski](https://github.com/AstroGibbon363/panostitch/blob/v0.4.7/docs/manual_pl.md).
+[English](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_en.md),
+[Česky](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_cs.md),
+[Deutsch](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_de.md),
+[Español](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_es.md),
+[Français](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_fr.md) and
+[Polski](https://github.com/AstroGibbon363/panostitch/blob/v0.5/docs/manual_pl.md).
 The wiki gives the path through a task; the manual explains every control.
 
 Bugs, questions and ideas: [Issues](https://github.com/AstroGibbon363/panostitch/issues).
