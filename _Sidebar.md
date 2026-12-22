@@ -3,6 +3,7 @@
 - [[Home]]
 - [[Installation]]
 - [[Quick start]]
+- [[v0.5 beta]]
 
 **Workflows**
 - [[Night panoramas]]

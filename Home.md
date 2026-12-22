@@ -17,6 +17,8 @@ It reads JPEG, TIFF, PNG, camera RAW, FITS and XISF. Every step runs only when y
 
 This wiki describes **v0.4.7**, the current release.
 
+**Testing the next version?** [[v0.5 beta]]: what's new in v0.5.0-beta1, how to get it, and how to report what goes wrong.
+
 **Getting going**
 - [[Installation]]: download, the first start on Windows, macOS and Linux, optional extras
 - [[Quick start]]: the window, Day and Night, and each tab in a few steps
